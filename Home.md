@@ -4,7 +4,7 @@ Before (insert link)
 
 (paste before screenshot)
 
-python code
+Below is the script
 `from bs4 import BeautifulSoup
 import requests
 
