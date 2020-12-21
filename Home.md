@@ -1,8 +1,11 @@
 Welcome to the FFC-Website-Redesign-Public wiki!
 
-Before (insert link)
-
+Before: https://www.fresnoflightcenter.com/boss.html
 (paste before screenshot)
+
+After: https://www.fresnoflightcenter.com/boss%20copy.html
+
+(past after screenshot)
 
 Below is the script
 
