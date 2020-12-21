@@ -308,7 +308,3 @@ with open(output_filename, "wb") as f_output:
 
 print("File Updated")
 '''`
-
-After (insert link)
-
-(past after screenshot)
